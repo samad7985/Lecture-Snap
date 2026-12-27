@@ -1,13 +1,94 @@
-.venv/
-venv/
+﻿# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Build and packaging
 build/
 dist/
 *.spec
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# PyInstaller
+*.manifest
+
+# IDE and OS files
 .idea/
 .vscode/
+.spyderproject
+.spyproject
 .DS_Store
 Thumbs.db
+*.swp
+*.tmp
+*.bak
 
+# Python testing and caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+.env*
+!.env.example
+.pypirc
+.streamlit/secrets.toml
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+secrets.json
+credentials.json
+token.json
+*_credentials.json
+
+# Local databases and user data
+*.db
+*.sqlite
+*.sqlite3
+local_settings.py
+user_data/
+userdata/
+local_data/
+exports/
+output/
+
+# Installer binaries
 installer/*.exe
+
+# Other generated files
+*.mo
+*.pot
+*.pid
+*.rdb
+*.aof
